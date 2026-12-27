@@ -1,0 +1,9 @@
+{
+  "nombre": "sintetico_1m",
+  "ruta": "datos/sintetico_1m.csv",
+  "separador": ",",
+  "agrupar_por": "categoria",
+  "sumar": {"columna": "precio_centavos", "decimales": 0},
+  "multiplicar_por": {"columna": "cantidad", "decimales": 0},
+  "filtro": {"columna": "cantidad", "decimales": 0, "minimo": 5}
+}
