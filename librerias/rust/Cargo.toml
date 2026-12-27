@@ -1,0 +1,12 @@
+[package]
+name = "bench_rust"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+csv = "1"
+# arbitrary_precision conserva los números como texto, sin pasar por f64.
+serde_json = { version = "1", features = ["arbitrary_precision"] }
