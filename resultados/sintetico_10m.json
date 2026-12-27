@@ -1,0 +1,284 @@
+{
+  "dataset": "sintetico_10m",
+  "filas": 10000000,
+  "tamano_bytes": 249302598,
+  "repeticiones": 10,
+  "fecha": "2026-12-27T18:33:12+00:00",
+  "equipo": {
+    "sistema": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.41",
+    "procesador": "Intel(R) Core(TM) 5 210H",
+    "ram": "7897740 kB",
+    "python": "3.13.18"
+  },
+  "implementaciones": {
+    "python": {
+      "mediana_segundos": 14.222037662500043,
+      "memoria_max_bytes": 19836928,
+      "mediciones": [
+        {
+          "segundos": 16.37962026499997,
+          "memoria_max_bytes": 19632128
+        },
+        {
+          "segundos": 14.595600724000064,
+          "memoria_max_bytes": 19685376
+        },
+        {
+          "segundos": 14.129790834000005,
+          "memoria_max_bytes": 19668992
+        },
+        {
+          "segundos": 14.247862677000057,
+          "memoria_max_bytes": 19673088
+        },
+        {
+          "segundos": 16.588904077000052,
+          "memoria_max_bytes": 19836928
+        },
+        {
+          "segundos": 14.531928719999996,
+          "memoria_max_bytes": 19623936
+        },
+        {
+          "segundos": 13.756399299999998,
+          "memoria_max_bytes": 19832832
+        },
+        {
+          "segundos": 14.196212648000028,
+          "memoria_max_bytes": 19718144
+        },
+        {
+          "segundos": 13.543096486000081,
+          "memoria_max_bytes": 19677184
+        },
+        {
+          "segundos": 13.378977987999974,
+          "memoria_max_bytes": 19554304
+        }
+      ]
+    },
+    "polars": {
+      "mediana_segundos": 1.3817606920000003,
+      "memoria_max_bytes": 299892736,
+      "mediciones": [
+        {
+          "segundos": 1.5202293339999642,
+          "memoria_max_bytes": 297127936
+        },
+        {
+          "segundos": 1.9599109289999888,
+          "memoria_max_bytes": 297283584
+        },
+        {
+          "segundos": 1.3326643090000516,
+          "memoria_max_bytes": 295264256
+        },
+        {
+          "segundos": 1.5991198749999285,
+          "memoria_max_bytes": 298840064
+        },
+        {
+          "segundos": 1.3920486089999713,
+          "memoria_max_bytes": 297156608
+        },
+        {
+          "segundos": 1.3714727750000293,
+          "memoria_max_bytes": 299892736
+        },
+        {
+          "segundos": 1.599487429000078,
+          "memoria_max_bytes": 296194048
+        },
+        {
+          "segundos": 1.2446032770000102,
+          "memoria_max_bytes": 297381888
+        },
+        {
+          "segundos": 1.2598549440000397,
+          "memoria_max_bytes": 296767488
+        },
+        {
+          "segundos": 1.2764943079999966,
+          "memoria_max_bytes": 299167744
+        }
+      ]
+    },
+    "rust": {
+      "mediana_segundos": 0.6795541595000145,
+      "memoria_max_bytes": 21270528,
+      "mediciones": [
+        {
+          "segundos": 0.7155863929999668,
+          "memoria_max_bytes": 21008384
+        },
+        {
+          "segundos": 0.7368437850000191,
+          "memoria_max_bytes": 21270528
+        },
+        {
+          "segundos": 0.741785617000005,
+          "memoria_max_bytes": 20959232
+        },
+        {
+          "segundos": 0.8793286760000001,
+          "memoria_max_bytes": 21032960
+        },
+        {
+          "segundos": 0.6985839679999799,
+          "memoria_max_bytes": 20869120
+        },
+        {
+          "segundos": 0.6605243510000491,
+          "memoria_max_bytes": 20795392
+        },
+        {
+          "segundos": 0.6467908930000021,
+          "memoria_max_bytes": 21000192
+        },
+        {
+          "segundos": 0.6549135559999968,
+          "memoria_max_bytes": 20963328
+        },
+        {
+          "segundos": 0.6482226630000696,
+          "memoria_max_bytes": 21020672
+        },
+        {
+          "segundos": 0.6366632599999775,
+          "memoria_max_bytes": 20865024
+        }
+      ]
+    },
+    "go": {
+      "mediana_segundos": 1.1954259684999897,
+      "memoria_max_bytes": 28561408,
+      "mediciones": [
+        {
+          "segundos": 1.257165705000034,
+          "memoria_max_bytes": 28360704
+        },
+        {
+          "segundos": 1.20821485700003,
+          "memoria_max_bytes": 28491776
+        },
+        {
+          "segundos": 1.2232504459999518,
+          "memoria_max_bytes": 28352512
+        },
+        {
+          "segundos": 1.5310801949999586,
+          "memoria_max_bytes": 28336128
+        },
+        {
+          "segundos": 1.3027204030000803,
+          "memoria_max_bytes": 28266496
+        },
+        {
+          "segundos": 1.175008776000027,
+          "memoria_max_bytes": 28561408
+        },
+        {
+          "segundos": 1.1826370799999495,
+          "memoria_max_bytes": 28483584
+        },
+        {
+          "segundos": 1.1346816389999503,
+          "memoria_max_bytes": 28119040
+        },
+        {
+          "segundos": 1.1441407720000143,
+          "memoria_max_bytes": 28422144
+        },
+        {
+          "segundos": 1.14713813700007,
+          "memoria_max_bytes": 28508160
+        }
+      ]
+    }
+  },
+  "resultado": {
+    "filas_omitidas": 0,
+    "grupos": [
+      {
+        "grupo": "libros",
+        "total": 113123120034
+      },
+      {
+        "grupo": "deportes",
+        "total": 113096942146
+      },
+      {
+        "grupo": "belleza",
+        "total": 113039830083
+      },
+      {
+        "grupo": "calzado",
+        "total": 113001148003
+      },
+      {
+        "grupo": "jardineria",
+        "total": 112965181909
+      },
+      {
+        "grupo": "alimentos",
+        "total": 112744738832
+      },
+      {
+        "grupo": "ferreteria",
+        "total": 112682782611
+      },
+      {
+        "grupo": "floristeria",
+        "total": 112682504646
+      },
+      {
+        "grupo": "farmacia",
+        "total": 112626175383
+      },
+      {
+        "grupo": "joyeria",
+        "total": 112621603596
+      },
+      {
+        "grupo": "hogar",
+        "total": 112604329947
+      },
+      {
+        "grupo": "oficina",
+        "total": 112591541411
+      },
+      {
+        "grupo": "musica",
+        "total": 112505271113
+      },
+      {
+        "grupo": "papeleria",
+        "total": 112487237058
+      },
+      {
+        "grupo": "ropa",
+        "total": 112480817623
+      },
+      {
+        "grupo": "iluminacion",
+        "total": 112386365120
+      },
+      {
+        "grupo": "jugueteria",
+        "total": 112365005731
+      },
+      {
+        "grupo": "bebidas",
+        "total": 112312132583
+      },
+      {
+        "grupo": "mascotas",
+        "total": 112285075534
+      },
+      {
+        "grupo": "electronica",
+        "total": 112211339187
+      }
+    ]
+  }
+}

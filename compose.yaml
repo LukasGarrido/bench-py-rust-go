@@ -1,0 +1,11 @@
+name: bench-py-rust-go
+services:
+  bench:
+    build: .
+    image: bench-py-rust-go
+    volumes:
+      - ./datos:/entrada:ro
+      - csv:/app/datos
+      - ./resultados:/app/resultados
+volumes:
+  csv:
