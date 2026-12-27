@@ -1,1 +1,5 @@
 datos/*.csv
+__pycache__/
+.pytest_cache/
+librerias/rust/target/
+librerias/go/libbench_go.*
